@@ -15,7 +15,7 @@
 .review{grid-column:1/-1;padding:22px 26px}.review header{flex-wrap:wrap}.review h2{font-size:20px;color:#ffda8c}.review h2:before{display:none}.review strong{color:#ffda8c}.review p{margin:8px 0 0;line-height:1.8}
 .grade{display:grid;grid-template-columns:110px 75px 1fr;gap:10px;align-items:center;padding:14px 0;border-top:1px solid #2b394b}.grade p{margin:0}.grade em{font-weight:700;font-style:normal;color:#84decf}.review header{margin-bottom:14px}.story{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:18px 0}.story div{border-left:2px solid #5785b7;padding-left:14px}.story em{color:#95c5ff}.review h3{margin:15px 0 0;font-size:16px;color:#ffda8c}
 @media(max-width:760px){.review{padding:16px}.grade{grid-template-columns:1fr auto}.grade p{grid-column:1/-1}.story{grid-template-columns:1fr}.cut video{height:54vh}#shows{justify-content:flex-start}}
-</style>
+.obs.design-note{grid-column:1/-1;--c:#ffda8c}</style>
 <header><div><label>▸▸　剪辑展示</label></div></header>
 <nav id="shows"><button>观察现象</button><button>口播高光1</button><button>口播高光2</button><button>口播高光3</button><button>口播高光4</button></nav><a id="original" hidden target="_blank" rel="noopener noreferrer">在哔哩哔哩观看原始视频 ↗</a><main></main><footer>评分为各自的编辑自评。选片六项相加，满分 14 分。标题七项相加，满分 100 分，独立于选片排名。</footer>
 <script>
@@ -61,7 +61,8 @@ return
 if(show===-2){
 document.querySelector('main').innerHTML=`
 <article class="obs"><small>01　高光选取</small><h2>同样的提示词，每次选出的第一名都不同</h2><p>多次使用相同的提示词，排在第一位的片段每次都变。把范围扩大到前 20 名，约有 16 个片段重复出现。</p><div class="metric"><b>80%</b>Top 20 片段重合率</div></article>
-<article class="obs"><small>02　标题生成</small><h2>标题质量差异明显，AI 评分却很接近</h2><p>生成的标题也不稳定。人工评审认为，排名前三的标题质量相差很大，但 AI 给出的分数十分接近，很难据此选出最好的标题。</p><div class="metric"><b>1–2 分</b>Top 3 标题的 AI 评分差距（满分 100 分）</div></article>`
+<article class="obs"><small>02　标题生成</small><h2>标题质量差异明显，AI 评分却很接近</h2><p>生成的标题也不稳定。人工评审认为，排名前三的标题质量相差很大，但 AI 给出的分数十分接近，很难据此选出最好的标题。</p><div class="metric"><b>1–2 分</b>Top 3 标题的 AI 评分差距（满分 100 分）</div></article>
+<article class="obs design-note"><small>03　动效与视频素材</small><h2>让模型知道画面该怎么动、哪些素材可以用</h2><p>挑选设计感强的动效 Skill，配上画面清晰、授权范围明确且符合使用场景的高清视频素材。把风格示例、动效节奏和素材用途一起提供给模型，让它能根据口播内容选择合适的画面和转场。</p></article>`
 return
 }
 
