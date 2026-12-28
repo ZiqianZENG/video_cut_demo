@@ -46,7 +46,7 @@ const grades=[
 ['知识价值',2,'把失败样本纳入判断的方法，也适用于投资、商业和个人决策。']]
 document.querySelector('main').innerHTML=`
 <div class="podcast"><label>第 1 名　/　幸存者偏差</label><h1>飞机弹孔和基金冠军，藏着同一个统计陷阱</h1><small>原音频编号 06　·　原音频选段 1 分 20 秒　·　两版成片各 65.9 秒</small></div>
-${[['motion','默认风格'],['still','纸质拼贴风']].map(([file,name])=>`<article class="cut"><section><h2>${name}</h2><small>9:16　竖屏</small></section><video aria-label="${name}" controls playsinline preload="metadata" poster="assets/${file}-cover.png" src="assets/${file==='still'?'mini-animation':file}.mp4"></video></article>`).join('')}
+${[['motion','默认风格'],['still','纸质拼贴风']].map(([file,name])=>`<article class="cut"><section><h2>${name}</h2><small>9:16　竖屏</small></section><video aria-label="${name}" controls playsinline preload="metadata" poster="assets/${file}-cover.png" src="assets/${file==='still'?'mini-animation':file}.mp4"></video>${file==='still'?'<small style="display:block;padding:12px 16px;text-align:center">动画使用Seedance-2.0-mini，费用约5.47元</small>':''}</article>`).join('')}
 <article class="review"><header><h2>首选片段评分</h2><strong>11.5 / 12</strong><small>折合 95.8 分</small></header>
 ${grades.map(([k,v,d])=>`<div class="grade"><div>${k}</div><em>${v} / 2</em><p>${d}</p></div>`).join('')}</article>
 <article class="review"><h2>为什么排第一？</h2><p>提出概念 → 讲述故事 → 认知反转 → 现实应用 → 提炼规律</p>
