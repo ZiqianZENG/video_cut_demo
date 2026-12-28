@@ -17,10 +17,10 @@
 @media(max-width:760px){.review{padding:16px}.grade{grid-template-columns:1fr auto}.grade p{grid-column:1/-1}.story{grid-template-columns:1fr}.cut video{height:54vh}#shows{justify-content:flex-start}}
 .obs.design-note{grid-column:1/-1;--c:#ffda8c}</style>
 <header><div><label>▸▸　剪辑展示</label></div></header>
-<nav id="shows"><button>观察现象</button><button>口播高光1</button><button>口播高光2</button><button>口播高光3</button><button>口播高光4</button></nav><a id="original" hidden target="_blank" rel="noopener noreferrer">在哔哩哔哩观看原始视频 ↗</a><main></main><footer>评分为各自的编辑自评。选片六项相加，满分 14 分。标题七项相加，满分 100 分，独立于选片排名。</footer>
+<nav id="shows"><button>口播高光1</button><button>口播高光2</button><button>口播高光3</button><button>口播高光4</button><button>观察现象</button></nav><a id="original" hidden target="_blank" rel="noopener noreferrer">在哔哩哔哩观看原始视频 ↗</a><main></main><footer>评分为各自的编辑自评。选片六项相加，满分 14 分。标题七项相加，满分 100 分，独立于选片排名。</footer>
 <script>
 const originals=['https://www.bilibili.com/video/BV1wRUaziEs1/','https://www.bilibili.com/video/BV12myDzEEjs/','https://www.bilibili.com/video/BV148Ciz6EgL/'];
-let show=-2;
+let show=-1;
 const prices=[["¥2.23", "≈ ¥6.30", "原费用 ¥1.19，另加 ¥1.04。", "按原剪辑报告的模型用量估算。"], ["≈ ¥2.1387", "≈ ¥7.14", "原费用 ≈ ¥1.0987，另加 ¥1.04。", "只计首轮任务，不含后续修改。"], ["≈ ¥2.1960", "≈ ¥7.26", "原费用 ≈ ¥1.1560，另加 ¥1.04。", "包含剪辑和标题约 ¥6.26，以及一张封面的选帧、分析与排版约 ¥1.00。"]];
 const notes=[['三段六项均满分，按原片出现顺序排列，苹果这段最早。','前两名同为 13 分。第一名开头钩子多 1 分，表达表现少 1 分。原记录未说明同分排序规则。'],['前两段各项同分，股灾故事在原片中出现得更早，排在第一。','六项均满分，比第二名高 1 分。父女对话从具体的生活场景切入，再落到消费判断。'],['三段均为 14 分。按原片起点排序，关于极简的追问最先出现。','前两名同为 13 分。第一名独立性多 1 分，表达表现少 1 分。原记录未说明同分排序规则。']];
 const [sets,clip,title]=[[[{"v": "assets/0-0.mp4", "p": "assets/0-0.png", "title": "苹果困局：守业者选不出创新者", "why": "主持人先给出新品背景，嘉宾直接亮明严重下调苹果预期；随后用创新者会任命守业者、守业者却任命不了创新者，以及转型期不能只看财务业绩两层论证说明硬件思维为何卡住AI转型。", "reason": "一句组织悖论，点透接班难题", "s": [4, 2, 2, 2, 2, 2], "h": [19, 19, 14, 14, 9, 10, 9], "start": 862.79, "duration": 124.057267}, {"v": "assets/1-0.mp4", "p": "assets/1-0.png", "title": "马斯克拍板，谁敢说不？", "why": "从硅谷工厂走访切入，嘉宾转述车型会议的故事，以玩笑收尾。会议细节是转述。", "reason": "直指团队为何沉默", "s": [4, 2, 2, 2, 1, 2], "h": [17, 20, 13, 15, 10, 10, 10], "start": 1540.54, "duration": 55.021634}], [{"v": "assets/2-0.mp4", "p": "assets/2-0.png", "title": "2015股灾前，我们提前一个月撤了", "why": "先给“提前一个月撤”的结果，再用监管查配资、江浙摸排、十倍杠杆和散户口号交代原因，亲历细节完整。", "reason": "提前撤退的时间和结果，让人想知道原因", "s": [4, 2, 2, 2, 1, 2], "h": [17, 18, 15, 14, 8, 10, 9], "start": 116.12, "duration": 121.44}, {"v": "assets/3-0.mp4", "p": "assets/3-0.png", "title": "付鹏看懂泡泡玛特，靠女儿讲盲盒", "why": "从女儿拆盲盒讲到父辈集邮，解释付鹏如何从年轻人的喜好判断消费需求。", "reason": "父女对话带出投资判断", "s": [4, 2, 2, 2, 2, 2], "h": [19, 20, 15, 14, 9, 10, 10], "start": 542.72, "duration": 108.8}], [{"v": "assets/4-0.mp4", "p": "assets/4-0.png", "title": "普通人的极简，就是穷吗？", "why": "主持人对“普通人的极简就是穷吗”当面追问，嘉宾先致歉、再厘清极简不是穷人美，并说明经济底气对选择的影响，问答完整。", "reason": "把极简和穷摆在一起，问题很尖锐", "s": [4, 2, 2, 2, 2, 2], "h": [18, 19, 13, 14, 8, 10, 10], "start": 1152.985167, "duration": 157.5574}, {"v": "assets/5-0.mp4", "p": "assets/5-0.png", "title": "向上社交，认识谁不如能帮谁解决问题", "why": "从报班认识人讲到靠解决问题拿下爱立信合同，因果清楚，中段有重复。", "reason": "点明人脉形成的条件", "s": [4, 2, 2, 2, 1, 2], "h": [20, 19, 14, 15, 9, 10, 10], "start": 2804.99, "duration": 112.3122}]], {"独立性": 4, "开头钩子": 2, "主题聚焦": 2, "内容兑现": 2, "表达表现": 2, "嘉宾价值": 2}, {"认知价值": 20, "点击欲望": 20, "具体性": 15, "观点力度": 15, "语言辨识度": 10, "内容匹配度": 10, "简洁易懂": 10}];
@@ -34,7 +34,7 @@ else if(show===-1)link.href='https://www.xiaoyuzhoufm.com/episode/6b2be8faee3931
 else link.removeAttribute('href')
 
 const groups=sets[show],fees=prices[show];
-document.querySelectorAll('#shows button').forEach((e,i)=>{e.className=show===i-2?'active':'';e.onclick=()=>{show=i-2;draw()}})
+document.querySelectorAll('#shows button').forEach((e,i)=>{const target=[-1,0,1,2,-2][i];e.className=show===target?'active':'';e.onclick=()=>{show=target;draw()}})
 document.querySelector('footer').hidden=show<0
 if(show===-1){
 const grades=[
